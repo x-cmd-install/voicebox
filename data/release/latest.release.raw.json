@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1992294400,
       "digest": "sha256:a2743603e76e49d3d03e8d17afc243b134d8b290f2993f359c90f9baf2f97372",
-      "download_count": 4,
+      "download_count": 63,
       "created_at": "2026-12-02T21:22:12Z",
       "updated_at": "2026-12-02T21:23:08Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/cuda-libs-linux-x86_64-cu128-v1.tar.gz.part001"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 808310282,
       "digest": "sha256:7a1b3bbcbdf3b28b3c5042b3d151eeec7b637548d40a92639f78363c55f3db90",
-      "download_count": 6,
+      "download_count": 66,
       "created_at": "2026-12-02T21:22:12Z",
       "updated_at": "2026-12-02T21:22:37Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/cuda-libs-linux-x86_64-cu128-v1.tar.gz.part002"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:e20155abaffade1aacf5608bef5327ce6064437ca2f67e57ab5f4db2c9c8b623",
-      "download_count": 3,
+      "download_count": 54,
       "created_at": "2026-12-02T21:22:12Z",
       "updated_at": "2026-12-02T21:22:12Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/cuda-libs-linux-x86_64-cu128-v1.tar.gz.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1992294400,
       "digest": "sha256:690a8f39591ed20dcf8674687c94b669e88c429fbbaaefe1c48a7a017cd47d2c",
-      "download_count": 30,
+      "download_count": 1387,
       "created_at": "2026-12-02T21:20:15Z",
       "updated_at": "2026-12-02T21:21:21Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/cuda-libs-windows-x86_64-cu128-v1.tar.gz.part001"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 119633365,
       "digest": "sha256:f76ee59a15278c286c812ea6cc052e39beecd60335b195bcd200bb4c38111563",
-      "download_count": 39,
+      "download_count": 853,
       "created_at": "2026-12-02T21:20:16Z",
       "updated_at": "2026-12-02T21:20:23Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/cuda-libs-windows-x86_64-cu128-v1.tar.gz.part002"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:b0581d2c5281be7a662f511e0f92611c8c13f0735e98cd3e7ea7a335a6a9f147",
-      "download_count": 16,
+      "download_count": 357,
       "created_at": "2026-12-02T21:20:15Z",
       "updated_at": "2026-12-02T21:20:16Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/cuda-libs-windows-x86_64-cu128-v1.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 241,
       "digest": "sha256:0eaeaceb8c6a746834ba89f5ea0c9b3b8f8e2b1d55d691cc408458c308da5ac0",
-      "download_count": 3,
+      "download_count": 28,
       "created_at": "2026-12-02T21:20:15Z",
       "updated_at": "2026-12-02T21:20:16Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/cuda-libs.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 13652,
       "digest": "sha256:359b90f8e25b8e247487d2c6e098f9cf0951137019a96e1d7818eb6a65ed524b",
-      "download_count": 817,
+      "download_count": 12480,
       "created_at": "2026-12-02T21:45:24Z",
       "updated_at": "2026-12-02T21:45:24Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/latest.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1992294400,
       "digest": "sha256:b3a041272f560c80c5ef1145ee7b5cd021f67930eabe59eaec0f53b1cb577ca9",
-      "download_count": 0,
+      "download_count": 24,
       "created_at": "2026-12-02T21:27:35Z",
       "updated_at": "2026-12-02T21:28:52Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part001"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1992294400,
       "digest": "sha256:1e7ba64616d0481664fe7074e8dcd8a80ab9b8086aa5c23721ee7f075f732d4e",
-      "download_count": 0,
+      "download_count": 28,
       "created_at": "2026-12-02T21:27:35Z",
       "updated_at": "2026-12-02T21:29:16Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part002"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1497685648,
       "digest": "sha256:7c935a76bbdd0b957b384f9700767c6ec466eaf85473368bfdf3c59e55b7b6bf",
-      "download_count": 2,
+      "download_count": 28,
       "created_at": "2026-12-02T21:27:35Z",
       "updated_at": "2026-12-02T21:28:34Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part003"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:0965968ba0f664b21796f86c58c2f8c538f1fe0a71cb6b818d8e74ea46354b4d",
-      "download_count": 1,
+      "download_count": 18,
       "created_at": "2026-12-02T21:27:35Z",
       "updated_at": "2026-12-02T21:27:35Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1720585340,
       "digest": "sha256:74a5038d95f402d874fc8ea4e75a0caa2e803a5eca58e2d9b50528ddf4cea07c",
-      "download_count": 4,
+      "download_count": 43,
       "created_at": "2026-12-02T21:17:27Z",
       "updated_at": "2026-12-02T21:19:04Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:33742ecc88d853ef2ec39cc8aa2d0dfdf4f1f4e281ee847e06b9b000dbd9b81a",
-      "download_count": 3,
+      "download_count": 24,
       "created_at": "2026-12-02T21:17:27Z",
       "updated_at": "2026-12-02T21:17:27Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 245,
       "digest": "sha256:6f800a54d5271120072cc678258cd015d6a53fa550d270902b4dd34b45696415",
-      "download_count": 1,
+      "download_count": 18,
       "created_at": "2026-12-02T21:17:27Z",
       "updated_at": "2026-12-02T21:17:28Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/rocm-libs.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 1463668098,
       "digest": "sha256:bc187a00ca92fcee510100c869a02826d6d902c8d85235b90f1fb3439f6cbbe4",
-      "download_count": 4,
+      "download_count": 47,
       "created_at": "2026-12-02T21:22:13Z",
       "updated_at": "2026-12-02T21:23:09Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-cuda-linux-x86_64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:86fc607730aeb6262745e71196dcdcda9966b80b8612d9aa304628acd52dbc95",
-      "download_count": 3,
+      "download_count": 41,
       "created_at": "2026-12-02T21:22:12Z",
       "updated_at": "2026-12-02T21:22:13Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-cuda-linux-x86_64.tar.gz.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1048993337,
       "digest": "sha256:0d3a1e2d71c2282751813e7741a1dd33c6a3e36c2a2a9f007391313d5bdc0ed3",
-      "download_count": 32,
+      "download_count": 1555,
       "created_at": "2026-12-02T21:20:16Z",
       "updated_at": "2026-12-02T21:20:57Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-cuda-windows-x86_64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:db2c9b2a2e2e5653b84a8788813377c1f78dbc706b07bd6882514f33f27c7090",
-      "download_count": 30,
+      "download_count": 553,
       "created_at": "2026-12-02T21:20:16Z",
       "updated_at": "2026-12-02T21:20:16Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-cuda-windows-x86_64.tar.gz.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1481572554,
       "digest": "sha256:8212b0729803070aad864cb3dc268af1605ba02f0731fe72cf32b6efe08fb618",
-      "download_count": 3,
+      "download_count": 22,
       "created_at": "2026-12-02T21:27:35Z",
       "updated_at": "2026-12-02T21:28:24Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-rocm-linux-x86_64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:44ad536cab004965b88b04730a982b7ce24d331a4036d41757254ad6a454a20c",
-      "download_count": 0,
+      "download_count": 21,
       "created_at": "2026-12-02T21:27:35Z",
       "updated_at": "2026-12-02T21:27:36Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-rocm-linux-x86_64.tar.gz.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 642742349,
       "digest": "sha256:91c8045ca18f38455ac2bec8cb89f7bcd41c7ca41c0e26d50c4b24b3c71772bc",
-      "download_count": 4,
+      "download_count": 37,
       "created_at": "2026-12-02T21:17:27Z",
       "updated_at": "2026-12-02T21:18:01Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-rocm-windows-x86_64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:1fcf9e54edf5a097a47bea9fe8d45208cb043ce02b19e928eb5e3f904d6d1aef",
-      "download_count": 3,
+      "download_count": 27,
       "created_at": "2026-12-02T21:17:27Z",
       "updated_at": "2026-12-02T21:17:27Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/voicebox-server-rocm-windows-x86_64.tar.gz.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 652383339,
       "digest": "sha256:cb566a742322f62312cdbc129749127f658c5f453e5b988fd438ffbe23d430c7",
-      "download_count": 52,
+      "download_count": 1081,
       "created_at": "2026-12-02T21:18:34Z",
       "updated_at": "2026-12-02T21:19:00Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_aarch64.dmg"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 857954808,
       "digest": "sha256:43cd9affa146f9a3fe8499f13c5a916af228a2ad08a93ffb4d5e645e3f8bc843",
-      "download_count": 16,
+      "download_count": 225,
       "created_at": "2026-12-02T21:21:04Z",
       "updated_at": "2026-12-02T21:21:43Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_amd64.AppImage"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 420,
       "digest": "sha256:b0436432a8fb6736300dadee45d3e2276c6db6105ca915fdcb984bf19b8a2f8b",
-      "download_count": 1,
+      "download_count": 13,
       "created_at": "2026-12-02T21:21:44Z",
       "updated_at": "2026-12-02T21:21:46Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_amd64.AppImage.sig"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 856400771,
       "digest": "sha256:45371c71af34e492dd60e311da55d1e7590fa972b8e0d6054b44ae308dde73d2",
-      "download_count": 2,
+      "download_count": 18,
       "created_at": "2026-12-02T21:21:47Z",
       "updated_at": "2026-12-02T21:22:20Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_amd64.AppImage.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 428,
       "digest": "sha256:5bd25cfef4c271a272784cdaacfe4b2d48ba3f523f8b1394519e61f032c478b0",
-      "download_count": 1,
+      "download_count": 13,
       "created_at": "2026-12-02T21:22:21Z",
       "updated_at": "2026-12-02T21:22:21Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_amd64.AppImage.tar.gz.sig"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 776303762,
       "digest": "sha256:c0fb955e6bd52826a81f479b7015c57cf5cf42a96697e79984adf688e571fabc",
-      "download_count": 3,
+      "download_count": 63,
       "created_at": "2026-12-02T21:20:30Z",
       "updated_at": "2026-12-02T21:20:59Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_amd64.deb"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 412,
       "digest": "sha256:6dc163f547fee9e714070a1051943004feadccc8e934e2b767c432ac0fc50dba",
-      "download_count": 1,
+      "download_count": 15,
       "created_at": "2026-12-02T21:21:03Z",
       "updated_at": "2026-12-02T21:21:04Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_amd64.deb.sig"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 574173515,
       "digest": "sha256:f373ac477f34f932a72a820c1a3d612aef3583d828822beae3822c52607ef433",
-      "download_count": 30,
+      "download_count": 669,
       "created_at": "2026-12-02T21:30:57Z",
       "updated_at": "2026-12-02T21:31:12Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64-setup.exe"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 420,
       "digest": "sha256:1e42f137b6b183168af8ebf1e70d9645e119c4e82c6601a66d8bf29df5a0c4fb",
-      "download_count": 3,
+      "download_count": 39,
       "created_at": "2026-12-02T21:31:13Z",
       "updated_at": "2026-12-02T21:31:14Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64-setup.exe.sig"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 574173669,
       "digest": "sha256:a4c8411f5761b373e9207fce4e5d9672d17248c8b28454966ae96a6f701f4823",
-      "download_count": 2,
+      "download_count": 24,
       "created_at": "2026-12-02T21:31:15Z",
       "updated_at": "2026-12-02T21:31:35Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64-setup.nsis.zip"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 424,
       "digest": "sha256:bdd0ceb4b2a8451f6e974f1ffd39d4a695e0afdb7f0c486238a56aff84b408d9",
-      "download_count": 0,
+      "download_count": 14,
       "created_at": "2026-12-02T21:31:36Z",
       "updated_at": "2026-12-02T21:31:37Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64-setup.nsis.zip.sig"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 593935820,
       "digest": "sha256:81c1476f20e069e52ff483bcf15172d2479637f2ef3ed494208a8fbe030835f5",
-      "download_count": 2,
+      "download_count": 128,
       "created_at": "2026-12-02T21:47:48Z",
       "updated_at": "2026-12-02T21:48:14Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64.dmg"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 575119360,
       "digest": "sha256:753bba0337ec445a8d9ca7001ec61134b16e369df64e2fbe7bc13d54b07e14d1",
-      "download_count": 168,
+      "download_count": 3650,
       "created_at": "2026-12-02T21:29:59Z",
       "updated_at": "2026-12-02T21:30:33Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64_en-US.msi"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 420,
       "digest": "sha256:89bcd6e2d55efc77fc4a980415aa812d02a9201110ba7b32d843e4216f6b56ee",
-      "download_count": 0,
+      "download_count": 20,
       "created_at": "2026-12-02T21:30:34Z",
       "updated_at": "2026-12-02T21:30:34Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64_en-US.msi.sig"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 575119514,
       "digest": "sha256:db51aaeb46b440d10329b7d1f932f604663d7c8dd88b07d56e81fc27541baef2",
-      "download_count": 52,
+      "download_count": 712,
       "created_at": "2026-12-02T21:30:35Z",
       "updated_at": "2026-12-02T21:30:55Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64_en-US.msi.zip"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 424,
       "digest": "sha256:35a77dd65992710e07009f99b7ea9a63d6eecbfb7ff48552302d84b3dd84a01c",
-      "download_count": 0,
+      "download_count": 14,
       "created_at": "2026-12-02T21:30:56Z",
       "updated_at": "2026-12-02T21:30:57Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_0.7.1_x64_en-US.msi.zip.sig"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 650269855,
       "digest": "sha256:80205bdeb98b3044c72f78d5c495aae637abcb483984f5392a991fd5ad3adb81",
-      "download_count": 21,
+      "download_count": 249,
       "created_at": "2026-12-02T21:16:25Z",
       "updated_at": "2026-12-02T21:16:50Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_aarch64.app.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 408,
       "digest": "sha256:fadccab3e4b58a5a47c7db389da1a8300bb4a975fc744d1e7dec3688e721983e",
-      "download_count": 1,
+      "download_count": 14,
       "created_at": "2026-12-02T21:16:51Z",
       "updated_at": "2026-12-02T21:16:51Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_aarch64.app.tar.gz.sig"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 592563688,
       "digest": "sha256:f8cbe3193381f1712997247c1e5480d48d19d65285d816c3fdea72c6eab0244a",
-      "download_count": 2,
+      "download_count": 28,
       "created_at": "2026-12-02T21:44:31Z",
       "updated_at": "2026-12-02T21:45:21Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_x64.app.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 408,
       "digest": "sha256:6d2d00e3525504accc8f9ddf57f7acff8054ea02ae766a66b9c335513e6a7c82",
-      "download_count": 0,
+      "download_count": 14,
       "created_at": "2026-12-02T21:45:22Z",
       "updated_at": "2026-12-02T21:45:22Z",
       "browser_download_url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.1/Voicebox_x64.app.tar.gz.sig"
@@ -1590,10 +1590,10 @@
   "body": "Long transcriptions come first: on Apple Silicon, audio over about 30 seconds no longer loops or ends in garbage or the wrong script, and it transcribes faster, up to about 12x on the worst files. The rest of the release is about the first five minutes. A fresh install opens a four-step setup that checks your machine, downloads a starter voice and plays a welcome line, and every page now says whether Speech, Dictation, Transcription and Writing help can run and offers a one-click fix when they can't. Generate also stops starting multi-GB model downloads silently. The Linux download links and install docs now match the AppImage and deb that shipped in 0.7.0, and the web bundle and desktop app pick up patched dependencies for several security advisories. Windows builds also load soxr again, which fixes the \"DLL load failed while importing soxr_ext\" error that broke Qwen downloads and adding voice samples. On Linux, the AppImage plays audio again and no longer freezes on Fedora.\n\n### Transcription\n\n- **Long transcriptions on Apple Silicon no longer loop or end in garbage, and they're faster.** On Apple Silicon, where Whisper runs on MLX, audio longer than about 30 seconds could end in a repeating loop (\"I know. I know. I know...\" dozens of times), random text, or text in the wrong script. Whisper decodes in 30-second windows, and the MLX path fed each window the text of the one before it, so the short, silence-padded last window was primed to repeat it, and the temperature fallback then climbed until it produced garbage. The MLX path now decodes each window on its own. The PyTorch path (Windows, Linux, Intel Macs) wasn't affected; it now pins the same setting as a guard. Turbo stays the default model; in testing on real voice memos every loop was gone and the worst files transcribed up to about 12x faster. Thanks to Jamie for the investigation that found the cause. (FAN-15784; [#1350](https://github.com/jamiepine/voicebox/pull/1350))\n- Some transcripts on Apple Silicon may now come back lowercase and without periods, a known side effect of decoding each window on its own.\n\n### Fixes\n\n- **Windows builds load soxr again.** v0.7.0's frozen Windows backend (CPU, CUDA and ROCm) failed with `DLL load failed while importing soxr_ext`, which broke Qwen model downloads and loads and adding voice samples. The wheel keeps soxr's DLL in a sibling `soxr.libs` directory that PyInstaller did not collect; a new `pyi_hooks/hook-soxr.py` bundles it, the same way `hook-onnx.py` already does for `onnx.libs`. — @Ha1baraA11 ([#1355](https://github.com/jamiepine/voicebox/pull/1355), [#1352](https://github.com/jamiepine/voicebox/issues/1352), [#1353](https://github.com/jamiepine/voicebox/issues/1353), [#1354](https://github.com/jamiepine/voicebox/issues/1354), [#1360](https://github.com/jamiepine/voicebox/issues/1360))\n- **Out-of-memory failures on small GPUs now say what to do.** When a generation runs out of GPU memory, for example loading Qwen 1.7B on a 4 GB card, the failed generation now suggests the 0.6B model (or a smaller model, closing other GPU apps, or CPU mode) instead of only showing the raw CUDA error. Thanks to @epsteinchile for the report. ([#1358](https://github.com/jamiepine/voicebox/issues/1358), [#1361](https://github.com/jamiepine/voicebox/pull/1361))\n- **The Linux AppImage no longer freezes on Fedora and plays audio.** 0.7.0's AppImage bundled GStreamer without any of its plugins and told it to look only inside the AppImage, so on every distribution WebKit logged \"GStreamer element autoaudiosink not found\" when the app started and played nothing. On Fedora 44 the window then stopped updating on its loading spinner. The AppImage now bundles the GStreamer plugins that match its own GStreamer (playback and decoding, PulseAudio/PipeWire and ALSA output, Opus/WebM recording), and the release build fails if they go missing. With NVIDIA's proprietary driver loaded, the app also turns off WebKit's accelerated compositing, which the reporter needed on KDE Wayland. Thanks to @elmonster213 for the report. ([#1359](https://github.com/jamiepine/voicebox/issues/1359), [#1364](https://github.com/jamiepine/voicebox/pull/1364))\n\n### Documentation\n\n- **Linux download links point at the AppImage and deb.** The README download table, the docs home and Installation now link Linux users to the latest release's `Voicebox_<version>_amd64.AppImage` and `.deb`, with install steps (both update from inside the app; a deb update asks for your password through `pkexec`), instead of saying Linux builds are coming soon. The GPU page says the Linux CUDA and ROCm backends download from Settings → GPU. The Linux data folder is corrected to `~/.local/share/sh.voicebox.app/`. Building from source is still linked. ([#1344](https://github.com/jamiepine/voicebox/pull/1344)), ([#1345](https://github.com/jamiepine/voicebox/pull/1345))\n\n### First run\n\n- **First-run setup that ends with a voice you can hear.** A fresh install opens a four-step setup before the main window: Check (system, memory, free disk, model folder, GPU or CPU, model host reachability, with Re-check), Starter voice (Light = Kokoro 82M, Balanced = Qwen CustomVoice 0.6B, Best = Qwen CustomVoice 1.7B, preselected from the check, each with sizes and licence badges and one Download button with %, MB, MB/s, ETA and Cancel), Privacy, and Try it, which renders a welcome line with the starter voice and plays it as soon as it's ready. On a CPU-only machine first audio takes three clicks, and every starter model is commercially licensed. Every step can be skipped; download failures show the error with Retry, Change folder and Open logs; tiers that don't fit the disk or need a download while offline are disabled with the reason. Installs that already have voices, generations or captures never see it, and Settings → General → Run setup again reopens it. The GPU row uses the accelerator self-test when the server has it. Backed by `GET /setup/status`, `GET /setup/check`, `POST /setup/starter-profile` and `POST /setup/complete`. ([#1336](https://github.com/jamiepine/voicebox/pull/1336))\n\n### Engine readiness\n\n- **Every capability says whether it can run, and how to fix it if not.** Speech, Dictation, Transcription and Writing help each report one state (ready, not downloaded, downloading, loading, needs setup or error) from the new `GET /system/readiness`. A banner at the top of the Generate, Stories and Captures pages names what's missing (\"Speech isn't ready: Kokoro 82M isn't downloaded (350 MB)\") with **Download** and **Choose another**. It turns into inline progress while the model downloads and disappears when the model is ready. A status dot on the rail opens a list of every capability and its model, and a row opens the page that fixes it. Generate and Dictate stay visible but disabled, with the reason as their tooltip. Generate no longer starts a multi-GB download silently: the app sends `require_downloaded` and the server answers `409` instead of fetching. Deleting a model refreshes readiness at once. When the backend can't be reached, every page shows \"The Voicebox engine isn't running\" with **Retry** and **Open logs**. (FAN-15434; [#1335](https://github.com/jamiepine/voicebox/pull/1335))\n\n### Security\n\n- **Patched `seroval` and other dependencies with security advisories.** The web bundle now ships `seroval` 1.8.3, replacing 1.5.3 (GHSA-p6vx-979v-rg4c and four more), and the desktop app's Rust dependencies (OpenSSL, rustls, quinn-proto, h2, quick-xml, bytes, cookie, url) move to patched versions. (FAN-15765, #1349)\n\n_Voicebox is free and open source, built with [Capy](https://capy.ai?utm_source=voicebox&utm_medium=changelog&utm_campaign=built-with-capy)._\n",
   "reactions": {
     "url": "https://api.github.com/repos/jamiepine/voicebox/releases/464938584/reactions",
-    "total_count": 2,
-    "+1": 2,
+    "total_count": 6,
+    "+1": 5,
     "-1": 0,
-    "laugh": 0,
+    "laugh": 1,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
