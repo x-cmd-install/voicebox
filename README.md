@@ -14,15 +14,15 @@ x install voicebox
 
 ## Code insight
 
-Total: **131,784** lines of code across **593** files in the top 5 languages.
+Total: **132,734** lines of code across **595** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 46,076 | 2,226 | 10,061 | 253 |
-| Json | 43,208 | 0 | 3 | 44 |
-| Tsx | 26,983 | 970 | 2,002 | 134 |
-| TypeScript | 9,331 | 1,162 | 1,226 | 142 |
-| Rust | 4,838 | 392 | 660 | 20 |
+| Python | 46,490 | 2,235 | 10,152 | 255 |
+| Json | 43,412 | 0 | 3 | 44 |
+| Tsx | 27,221 | 982 | 2,008 | 134 |
+| TypeScript | 9,374 | 1,169 | 1,228 | 142 |
+| Rust | 4,889 | 391 | 664 | 20 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **131,784** lines of code across **593** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.2` (2026-12-04)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 45
 
 ## Popularity
 
-- **Stars**: 61,824 · **Forks**: 7,835 · **Open issues**: 797 · **Contributors**: 106
+- **Stars**: 61,867 · **Forks**: 7,843 · **Open issues**: 797 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 295 · **Open PRs**: 107 · **Closed issues**: 386 · **Open issues**: 411 · **Commits**: 1095
+- **Releases**: 30 · **Merged PRs**: 300 · **Open PRs**: 106 · **Closed issues**: 386 · **Open issues**: 411 · **Commits**: 1122
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 5 | 105 | 11 | 23 | 20 | 261 |
-| last60d | 2026-10-06 | 5 | 105 | 26 | 24 | 45 | 275 |
-| 90d | 2026-09-06 | 5 | 148 | 30 | 37 | 61 | 366 |
-| last180d | 2026-06-08 | 5 | 184 | 83 | 110 | 161 | 478 |
-| 360d | 2025-12-10 | 30 | 295 | 107 | 386 | 411 | 1005 |
-| last720d | 2024-12-15 | 30 | 295 | 107 | 386 | 411 | 1095 |
+| 30d | 2026-11-06 | 5 | 110 | 10 | 23 | 20 | 281 |
+| last60d | 2026-10-07 | 5 | 110 | 24 | 24 | 44 | 294 |
+| 90d | 2026-09-07 | 5 | 153 | 29 | 36 | 61 | 390 |
+| last180d | 2026-06-09 | 5 | 189 | 82 | 110 | 160 | 505 |
+| 360d | 2025-12-11 | 30 | 300 | 106 | 386 | 411 | 1032 |
+| last720d | 2024-12-16 | 30 | 300 | 106 | 386 | 411 | 1122 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for voicebox lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:23:19Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:00:50Z._
