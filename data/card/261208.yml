@@ -1,0 +1,183 @@
+about:
+  description: "The open-source AI voice studio. Clone, dictate, create."
+  license: MIT
+  homepage: https://voicebox.sh
+  head: 6737721
+  archived: false
+  latestVersion: "v0.7.2"
+  latestRelease: "v0.7.2"
+  latestPrerelease: ""
+  collectedAt: 2026-12-08T12:34:48Z
+timeline:
+  created: 2026-01-25
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-04
+  lastRelease: 2026-12-04
+  lastPrerelease: 
+popularity:
+  star: 62020
+  watcher: 261
+  fork: 7863
+  release: 30
+  contributor: 108
+  pullRequest: 610
+  issue: 800
+language:
+  Python: 2147270
+  TypeScript: 1461256
+  Rust: 259713
+  Shell: 27213
+  Just: 24058
+  JavaScript: 9851
+  Dockerfile: 5135
+  CSS: 4603
+  HTML: 2193
+totalBytes: 3941292
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 5
+    mergedPR: 117
+    openPR: 10
+    closedIssue: 25
+    openIssue: 20
+    commit: 295
+  last60d:
+    since: 2026-10-09
+    release: 5
+    mergedPR: 117
+    openPR: 23
+    closedIssue: 26
+    openIssue: 43
+    commit: 308
+  last90d:
+    since: 2026-09-09
+    release: 5
+    mergedPR: 160
+    openPR: 29
+    closedIssue: 37
+    openIssue: 60
+    commit: 404
+  last180d:
+    since: 2026-06-11
+    release: 5
+    mergedPR: 196
+    openPR: 82
+    closedIssue: 111
+    openIssue: 157
+    commit: 519
+  last360d:
+    since: 2025-12-13
+    release: 30
+    mergedPR: 307
+    openPR: 106
+    closedIssue: 388
+    openIssue: 412
+    commit: 1046
+  last720d:
+    since: 2024-12-18
+    release: 30
+    mergedPR: 307
+    openPR: 106
+    closedIssue: 388
+    openIssue: 412
+    commit: 1136
+total:
+  release: 30
+  mergedPR: 307
+  openPR: 106
+  closedIssue: 388
+  openIssue: 412
+  commit: 1136
+---
+path: /home/runner/.x-repo/github.com/jamiepine/voicebox
+collectedAt: 2026-12-08T12:34:55Z
+loc:
+  Python:
+    code: 46810
+    comments: 2242
+    blanks: 10229
+    files: 257
+  Json:
+    code: 43423
+    comments: 0
+    blanks: 3
+    files: 44
+  Tsx:
+    code: 27304
+    comments: 985
+    blanks: 2009
+    files: 135
+  TypeScript:
+    code: 9386
+    comments: 1174
+    blanks: 1229
+    files: 142
+  Rust:
+    code: 4889
+    comments: 391
+    blanks: 664
+    files: 20
+  Sh:
+    code: 501
+    comments: 118
+    blanks: 113
+    files: 10
+  JavaScript:
+    code: 403
+    comments: 40
+    blanks: 23
+    files: 3
+  Css:
+    code: 176
+    comments: 6
+    blanks: 27
+    files: 2
+  Toml:
+    code: 110
+    comments: 32
+    blanks: 20
+    files: 2
+  Dockerfile:
+    code: 62
+    comments: 43
+    blanks: 30
+    files: 1
+  Yaml:
+    code: 44
+    comments: 35
+    blanks: 16
+    files: 2
+  Html:
+    code: 42
+    comments: 0
+    blanks: 0
+    files: 3
+  Xml:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 2
+  Svg:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 4904
+    blanks: 1553
+    files: 23
+  Text:
+    code: 0
+    comments: 731
+    blanks: 144
+    files: 7
+total:
+  code: 133867
+  comments: 11450
+  blanks: 16222
+  files: 654
+---
+
+---
