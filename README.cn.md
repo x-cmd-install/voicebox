@@ -14,13 +14,13 @@ x install voicebox
 
 ## 代码洞察
 
-合计: **137,628** 行代码（覆盖前 5 种语言、共 **611** 个文件）。
+合计: **137,719** 行代码（覆盖前 5 种语言、共 **612** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 49,888 | 2,314 | 10,860 | 269 |
-| Json | 43,633 | 0 | 3 | 44 |
-| Tsx | 27,648 | 997 | 2,028 | 135 |
+| Python | 49,975 | 2,314 | 10,897 | 270 |
+| Json | 43,634 | 0 | 3 | 44 |
+| Tsx | 27,651 | 997 | 2,028 | 135 |
 | TypeScript | 9,543 | 1,180 | 1,235 | 142 |
 | Rust | 5,568 | 401 | 727 | 21 |
 
@@ -32,78 +32,78 @@ x install voicebox
 
 ## 发布
 
-- **最新版本**: `v0.7.2` (2026-12-04)
-- **最近提交**: 2026-12-10
+- **最新版本**: `v0.7.3` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 45 个
 
 ## 流行度
 
-- **Star**: 62,507 · **Fork**: 7,955 · **开放 issue**: 807 · **贡献者**: 109
+- **Star**: 62,625 · **Fork**: 7,967 · **开放 issue**: 807 · **贡献者**: 109
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 317 · **开放 PR**: 107 · **已关闭 issue**: 392 · **开放 issue**: 415 · **提交数**: 1179
+- **发布数**: 31 · **已合并 PR**: 319 · **开放 PR**: 107 · **已关闭 issue**: 393 · **开放 issue**: 414 · **提交数**: 1184
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 127 | 11 | 26 | 25 | 338 |
-| last60d | 2026-10-11 | 5 | 127 | 23 | 28 | 43 | 351 |
-| 90d | 2026-09-11 | 5 | 170 | 30 | 38 | 64 | 447 |
-| last180d | 2026-06-13 | 5 | 206 | 83 | 114 | 161 | 562 |
-| 360d | 2025-12-15 | 30 | 317 | 107 | 392 | 415 | 1089 |
-| last720d | 2024-12-20 | 30 | 317 | 107 | 392 | 415 | 1179 |
+| 30d | 2026-11-11 | 6 | 129 | 11 | 26 | 24 | 343 |
+| last60d | 2026-10-12 | 6 | 129 | 23 | 29 | 39 | 356 |
+| 90d | 2026-09-12 | 6 | 172 | 30 | 39 | 61 | 452 |
+| last180d | 2026-06-14 | 6 | 208 | 83 | 115 | 158 | 567 |
+| 360d | 2025-12-16 | 31 | 319 | 107 | 393 | 414 | 1094 |
+| last720d | 2024-12-21 | 31 | 319 | 107 | 393 | 414 | 1184 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [cuda-libs-linux-x86_64-cu128-v1.tar.gz.part001](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/cuda-libs-linux-x86_64-cu128-v1.tar.gz.part001) | 1.9 GiB | `native/linux/x64` |
-| [cuda-libs-linux-x86_64-cu128-v1.tar.gz.part002](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/cuda-libs-linux-x86_64-cu128-v1.tar.gz.part002) | 770.9 MiB | `native/linux/x64` |
-| [cuda-libs-linux-x86_64-cu128-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/cuda-libs-linux-x86_64-cu128-v1.tar.gz.sha256) | 105 B | `native/linux/x64` |
-| [cuda-libs-windows-x86_64-cu128-v1.tar.gz.part001](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/cuda-libs-windows-x86_64-cu128-v1.tar.gz.part001) | 1.9 GiB | `native/win/x64` |
-| [cuda-libs-windows-x86_64-cu128-v1.tar.gz.part002](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/cuda-libs-windows-x86_64-cu128-v1.tar.gz.part002) | 114.1 MiB | `native/win/x64` |
-| [cuda-libs-windows-x86_64-cu128-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/cuda-libs-windows-x86_64-cu128-v1.tar.gz.sha256) | 108 B | `native/win/x64` |
-| [cuda-libs.json](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/cuda-libs.json) | 241 B | `other` |
-| [gpl-sources-0.7.2.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/gpl-sources-0.7.2.tar.gz) | 109.4 MiB | `native/unknown` |
-| [gpl-sources-0.7.2.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/gpl-sources-0.7.2.tar.gz.sha256) | 91 B | `other` |
-| [latest.json](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/latest.json) | 10.5 KiB | `other` |
-| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part001](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part001) | 1.9 GiB | `native/linux/x64` |
-| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part002](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part002) | 1.9 GiB | `native/linux/x64` |
-| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part003](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part003) | 1.4 GiB | `native/linux/x64` |
-| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.sha256) | 107 B | `native/linux/x64` |
-| [rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz) | 1.6 GiB | `native/win/x64` |
-| [rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz.sha256) | 110 B | `native/win/x64` |
-| [rocm-libs.json](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/rocm-libs.json) | 245 B | `other` |
-| [voicebox-server-cuda-linux-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-cuda-linux-x86_64.tar.gz) | 1.4 GiB | `native/linux/x64` |
-| [voicebox-server-cuda-linux-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-cuda-linux-x86_64.tar.gz.sha256) | 107 B | `native/linux/x64` |
-| [voicebox-server-cuda-windows-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-cuda-windows-x86_64.tar.gz) | 1000.4 MiB | `native/win/x64` |
-| [voicebox-server-cuda-windows-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-cuda-windows-x86_64.tar.gz.sha256) | 110 B | `native/win/x64` |
-| [voicebox-server-rocm-linux-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-rocm-linux-x86_64.tar.gz) | 1.4 GiB | `native/linux/x64` |
-| [voicebox-server-rocm-linux-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-rocm-linux-x86_64.tar.gz.sha256) | 107 B | `native/linux/x64` |
-| [voicebox-server-rocm-windows-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-rocm-windows-x86_64.tar.gz) | 613.0 MiB | `native/win/x64` |
-| [voicebox-server-rocm-windows-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/voicebox-server-rocm-windows-x86_64.tar.gz.sha256) | 110 B | `native/win/x64` |
-| [Voicebox_0.7.2_aarch64.dmg](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_aarch64.dmg) | 622.3 MiB | `other` |
-| [Voicebox_0.7.2_amd64.AppImage](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_amd64.AppImage) | 818.3 MiB | `other` |
-| [Voicebox_0.7.2_amd64.AppImage.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_amd64.AppImage.sig) | 420 B | `other` |
-| [Voicebox_0.7.2_amd64.AppImage.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_amd64.AppImage.tar.gz) | 816.8 MiB | `native/linux/x64` |
-| [Voicebox_0.7.2_amd64.AppImage.tar.gz.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_amd64.AppImage.tar.gz.sig) | 428 B | `other` |
-| [Voicebox_0.7.2_amd64.deb](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_amd64.deb) | 740.4 MiB | `runtime/deb/amd64` |
-| [Voicebox_0.7.2_amd64.deb.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_amd64.deb.sig) | 412 B | `other` |
-| [Voicebox_0.7.2_x64-setup.exe](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64-setup.exe) | 547.7 MiB | `other` |
-| [Voicebox_0.7.2_x64-setup.exe.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64-setup.exe.sig) | 420 B | `other` |
-| [Voicebox_0.7.2_x64-setup.nsis.zip](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64-setup.nsis.zip) | 547.7 MiB | `other` |
-| [Voicebox_0.7.2_x64-setup.nsis.zip.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64-setup.nsis.zip.sig) | 424 B | `other` |
-| [Voicebox_0.7.2_x64.dmg](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64.dmg) | 566.5 MiB | `other` |
-| [Voicebox_0.7.2_x64_en-US.msi](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64_en-US.msi) | 548.6 MiB | `other` |
-| [Voicebox_0.7.2_x64_en-US.msi.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64_en-US.msi.sig) | 420 B | `other` |
-| [Voicebox_0.7.2_x64_en-US.msi.zip](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64_en-US.msi.zip) | 548.6 MiB | `other` |
-| [Voicebox_0.7.2_x64_en-US.msi.zip.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64_en-US.msi.zip.sig) | 424 B | `other` |
-| [Voicebox_aarch64.app.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_aarch64.app.tar.gz) | 620.2 MiB | `native/linux/arm64` |
-| [Voicebox_aarch64.app.tar.gz.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_aarch64.app.tar.gz.sig) | 408 B | `other` |
-| [Voicebox_x64.app.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_x64.app.tar.gz) | 565.2 MiB | `native/unknown` |
-| [Voicebox_x64.app.tar.gz.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_x64.app.tar.gz.sig) | 408 B | `other` |
+| [cuda-libs-linux-x86_64-cu128-v1.tar.gz.part001](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/cuda-libs-linux-x86_64-cu128-v1.tar.gz.part001) | 1.9 GiB | `native/linux/x64` |
+| [cuda-libs-linux-x86_64-cu128-v1.tar.gz.part002](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/cuda-libs-linux-x86_64-cu128-v1.tar.gz.part002) | 770.9 MiB | `native/linux/x64` |
+| [cuda-libs-linux-x86_64-cu128-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/cuda-libs-linux-x86_64-cu128-v1.tar.gz.sha256) | 105 B | `native/linux/x64` |
+| [cuda-libs-windows-x86_64-cu128-v1.tar.gz.part001](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/cuda-libs-windows-x86_64-cu128-v1.tar.gz.part001) | 1.9 GiB | `native/win/x64` |
+| [cuda-libs-windows-x86_64-cu128-v1.tar.gz.part002](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/cuda-libs-windows-x86_64-cu128-v1.tar.gz.part002) | 114.1 MiB | `native/win/x64` |
+| [cuda-libs-windows-x86_64-cu128-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/cuda-libs-windows-x86_64-cu128-v1.tar.gz.sha256) | 108 B | `native/win/x64` |
+| [cuda-libs.json](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/cuda-libs.json) | 241 B | `other` |
+| [gpl-sources-0.7.3.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/gpl-sources-0.7.3.tar.gz) | 109.4 MiB | `native/unknown` |
+| [gpl-sources-0.7.3.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/gpl-sources-0.7.3.tar.gz.sha256) | 91 B | `other` |
+| [latest.json](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/latest.json) | 10.0 KiB | `other` |
+| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part001](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part001) | 1.9 GiB | `native/linux/x64` |
+| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part002](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part002) | 1.9 GiB | `native/linux/x64` |
+| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part003](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.part003) | 1.4 GiB | `native/linux/x64` |
+| [rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/rocm-libs-linux-x86_64-rocm7.2-v1.tar.gz.sha256) | 107 B | `native/linux/x64` |
+| [rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz) | 1.6 GiB | `native/win/x64` |
+| [rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/rocm-libs-windows-x86_64-rocm7.2-v1.tar.gz.sha256) | 110 B | `native/win/x64` |
+| [rocm-libs.json](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/rocm-libs.json) | 245 B | `other` |
+| [voicebox-server-cuda-linux-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-cuda-linux-x86_64.tar.gz) | 1.3 GiB | `native/linux/x64` |
+| [voicebox-server-cuda-linux-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-cuda-linux-x86_64.tar.gz.sha256) | 107 B | `native/linux/x64` |
+| [voicebox-server-cuda-windows-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-cuda-windows-x86_64.tar.gz) | 992.2 MiB | `native/win/x64` |
+| [voicebox-server-cuda-windows-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-cuda-windows-x86_64.tar.gz.sha256) | 110 B | `native/win/x64` |
+| [voicebox-server-rocm-linux-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-rocm-linux-x86_64.tar.gz) | 1.4 GiB | `native/linux/x64` |
+| [voicebox-server-rocm-linux-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-rocm-linux-x86_64.tar.gz.sha256) | 107 B | `native/linux/x64` |
+| [voicebox-server-rocm-windows-x86_64.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-rocm-windows-x86_64.tar.gz) | 604.8 MiB | `native/win/x64` |
+| [voicebox-server-rocm-windows-x86_64.tar.gz.sha256](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/voicebox-server-rocm-windows-x86_64.tar.gz.sha256) | 110 B | `native/win/x64` |
+| [Voicebox_0.7.3_aarch64.dmg](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_aarch64.dmg) | 623.3 MiB | `other` |
+| [Voicebox_0.7.3_amd64.AppImage](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_amd64.AppImage) | 792.7 MiB | `other` |
+| [Voicebox_0.7.3_amd64.AppImage.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_amd64.AppImage.sig) | 420 B | `other` |
+| [Voicebox_0.7.3_amd64.AppImage.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_amd64.AppImage.tar.gz) | 791.2 MiB | `native/linux/x64` |
+| [Voicebox_0.7.3_amd64.AppImage.tar.gz.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_amd64.AppImage.tar.gz.sig) | 428 B | `other` |
+| [Voicebox_0.7.3_amd64.deb](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_amd64.deb) | 714.8 MiB | `runtime/deb/amd64` |
+| [Voicebox_0.7.3_amd64.deb.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_amd64.deb.sig) | 412 B | `other` |
+| [Voicebox_0.7.3_x64-setup.exe](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.exe) | 540.3 MiB | `other` |
+| [Voicebox_0.7.3_x64-setup.exe.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.exe.sig) | 420 B | `other` |
+| [Voicebox_0.7.3_x64-setup.nsis.zip](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.nsis.zip) | 540.3 MiB | `other` |
+| [Voicebox_0.7.3_x64-setup.nsis.zip.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64-setup.nsis.zip.sig) | 424 B | `other` |
+| [Voicebox_0.7.3_x64.dmg](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64.dmg) | 567.4 MiB | `other` |
+| [Voicebox_0.7.3_x64_en-US.msi](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64_en-US.msi) | 540.4 MiB | `other` |
+| [Voicebox_0.7.3_x64_en-US.msi.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64_en-US.msi.sig) | 420 B | `other` |
+| [Voicebox_0.7.3_x64_en-US.msi.zip](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64_en-US.msi.zip) | 540.4 MiB | `other` |
+| [Voicebox_0.7.3_x64_en-US.msi.zip.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_x64_en-US.msi.zip.sig) | 424 B | `other` |
+| [Voicebox_aarch64.app.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_aarch64.app.tar.gz) | 621.2 MiB | `native/linux/arm64` |
+| [Voicebox_aarch64.app.tar.gz.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_aarch64.app.tar.gz.sig) | 408 B | `other` |
+| [Voicebox_x64.app.tar.gz](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_x64.app.tar.gz) | 566.0 MiB | `native/unknown` |
+| [Voicebox_x64.app.tar.gz.sig](https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_x64.app.tar.gz.sig) | 408 B | `other` |
 
 ## 改进这些数据
 
@@ -114,4 +114,4 @@ voicebox 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T16:27:37Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T17:19:28Z._
